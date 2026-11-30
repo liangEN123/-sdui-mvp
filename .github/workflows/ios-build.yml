@@ -1,0 +1,36 @@
+name: Build iOS (free macOS runner)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      # 这一步只验证代码能否编译通过，不签名（unsigned，不能装到真机）。
+      - name: Build unsigned
+        run: |
+          xcodebuild \
+            -project SDUI.xcodeproj \
+            -scheme SDUI \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      # ============================================================
+      # 想要「能装到手机的签名 IPA」时，需要你自己的 Apple 证书，
+      # 在这里把证书(.p12)和描述文件(profile)作为 secrets 注入再签名。
+      # 免费 Apple ID 证书 7 天过期；付费开发者账号更稳定。
+      # ============================================================

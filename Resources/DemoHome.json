@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "screen": {
+    "title": "SDUI 示例首页",
+    "children": [
+      {
+        "id": "header",
+        "type": "glass",
+        "props": { "cornerRadius": 24, "padding": 20 },
+        "children": [
+          { "id": "t1", "type": "text", "props": { "text": "你好，SDUI", "fontSize": 28, "fontWeight": "bold" } },
+          { "id": "t2", "type": "text", "props": { "text": "这页界面完全由服务器下发的配置渲染，全是原生组件。", "fontSize": 15, "color": "#8E8E93" } }
+        ]
+      },
+      { "id": "sp1", "type": "spacer", "props": { "height": 16 } },
+      {
+        "id": "btn-list",
+        "type": "button",
+        "props": { "label": "进入列表页", "style": "glass" },
+        "events": { "tap": { "action": "navigate", "target": "bundle://DemoList" } }
+      },
+      { "id": "sp2", "type": "spacer", "props": { "height": 12 } },
+      {
+        "id": "btn-site",
+        "type": "button",
+        "props": { "label": "打开苹果官网" },
+        "events": { "tap": { "action": "openURL", "target": "https://www.apple.com" } }
+      },
+      { "id": "sp3", "type": "spacer", "props": { "height": 24 } },
+      {
+        "id": "list",
+        "type": "list",
+        "props": {
+          "dataSource": {
+            "inline": [
+              { "title": "原生渲染", "subtitle": "SwiftUI 直接绘制，不是网页" },
+              { "title": "服务端驱动", "subtitle": "布局与逻辑由配置下发" },
+              { "title": "可扩展", "subtitle": "注册新组件即可扩展能力" }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

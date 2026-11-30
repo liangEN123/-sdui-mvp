@@ -1,0 +1,20 @@
+# Codemagic 配置（未在环境验证，以官方文档为准）
+# 个人账号每月有 500 分钟免费 macOS M2 构建时长。
+workflows:
+  ios-build:
+    name: iOS Build
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    scripts:
+      - name: Install XcodeGen
+        script: brew install xcodegen
+      - name: Generate project
+        script: xcodegen generate
+      - name: Build unsigned
+        script: |
+          xcodebuild -project SDUI.xcodeproj \
+            -scheme SDUI \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            build

@@ -1,0 +1,27 @@
+{
+  "version": "1.0",
+  "screen": {
+    "title": "列表示例",
+    "children": [
+      {
+        "id": "desc",
+        "type": "text",
+        "props": { "text": "这个页面是从另一个地址加载的。", "fontSize": 15, "color": "#8E8E93" }
+      },
+      { "id": "sp1", "type": "spacer", "props": { "height": 16 } },
+      {
+        "id": "rows",
+        "type": "list",
+        "props": {
+          "dataSource": {
+            "inline": [
+              { "title": "页面 A", "subtitle": "通过 navigate 事件加载" },
+              { "title": "页面 B", "subtitle": "全部由配置描述" },
+              { "title": "页面 C", "subtitle": "无需重新编译 App" }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
