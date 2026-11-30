@@ -16,7 +16,7 @@ final class ComponentRegistry {
         builders[type]
     }
 
-    /// 内置组件集。MVP 先提供最常用的 8 种。
+    /// 内置组件集。通过 register 自由扩展。
     static let `default`: ComponentRegistry = {
         let registry = ComponentRegistry()
         registry.register("vstack") { node, context in AnyView(VStackComponent(node: node, context: context)) }
@@ -27,6 +27,8 @@ final class ComponentRegistry {
         registry.register("list") { node, context in AnyView(ListComponent(node: node, context: context)) }
         registry.register("spacer") { node, _ in AnyView(SpacerComponent(node: node)) }
         registry.register("glass") { node, context in AnyView(GlassComponent(node: node, context: context)) }
+        registry.register("video") { node, context in AnyView(VideoComponent(node: node, context: context)) }
+        registry.register("audio") { node, context in AnyView(AudioComponent(node: node, context: context)) }
         return registry
     }()
 }

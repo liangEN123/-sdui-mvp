@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "screen": {
+    "title": "媒体演示",
+    "children": [
+      {
+        "id": "title",
+        "type": "text",
+        "props": { "text": "视频与音频", "fontSize": 20, "fontWeight": "bold", "color": "#111827" }
+      },
+      { "id": "sp1", "type": "spacer", "props": { "height": 16 } },
+      {
+        "id": "video",
+        "type": "video",
+        "props": {
+          "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "height": 220
+        }
+      },
+      { "id": "sp2", "type": "spacer", "props": { "height": 16 } },
+      {
+        "id": "audio",
+        "type": "audio",
+        "props": {
+          "title": "示例音频",
+          "subtitle": "SoundHelix-Song-1",
+          "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        }
+      }
+    ]
+  }
+}
