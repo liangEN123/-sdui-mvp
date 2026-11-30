@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "screen": {
+    "title": "功能说明",
+    "children": [
+      {
+        "id": "title",
+        "type": "text",
+        "props": { "text": "框架能力", "fontSize": 20, "fontWeight": "bold", "color": "#111827" }
+      },
+      { "id": "sp1", "type": "spacer", "props": { "height": 16 } },
+      {
+        "id": "list",
+        "type": "list",
+        "props": {
+          "dataSource": {
+            "inline": [
+              { "title": "配置驱动", "subtitle": "页面结构完全由 JSON 描述" },
+              { "title": "原生渲染", "subtitle": "SwiftUI 直接绘制，非网页" },
+              { "title": "事件导航", "subtitle": "支持 navigate 与 openURL 动作" },
+              { "title": "组件可扩展", "subtitle": "通过注册表接入新组件" }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

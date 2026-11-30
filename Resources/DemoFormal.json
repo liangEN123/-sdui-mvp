@@ -19,7 +19,7 @@
         "id": "btn-start",
         "type": "button",
         "props": { "label": "开始使用" },
-        "events": { "tap": { "action": "navigate", "target": "bundle://DemoList" } }
+        "events": { "tap": { "action": "navigate", "target": "https://cdn.jsdelivr.net/gh/liangEN123/-sdui-mvp@main/Resources/DemoFormalList.json" } }
       },
       { "id": "sp3", "type": "spacer", "props": { "height": 28 } },
       {

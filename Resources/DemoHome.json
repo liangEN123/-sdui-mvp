@@ -17,7 +17,7 @@
         "id": "btn-list",
         "type": "button",
         "props": { "label": "进入列表页", "style": "glass" },
-        "events": { "tap": { "action": "navigate", "target": "bundle://DemoList" } }
+        "events": { "tap": { "action": "navigate", "target": "https://cdn.jsdelivr.net/gh/liangEN123/-sdui-mvp@main/Resources/DemoList.json" } }
       },
       { "id": "sp2", "type": "spacer", "props": { "height": 12 } },
       {

@@ -17,7 +17,10 @@ targets:
       - path: SDUI
       - path: DemoApp
     resources:
-      - path: Resources
+      - Resources/DemoHome.json
+      - Resources/DemoList.json
+      - Resources/DemoFormal.json
+      - Resources/DemoFormalList.json
     info:
       path: Info.plist
       properties:
