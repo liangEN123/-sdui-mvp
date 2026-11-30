@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "screen": {
+    "title": "SDUI",
+    "children": [
+      {
+        "id": "title",
+        "type": "text",
+        "props": { "text": "服务端驱动 UI 框架", "fontSize": 24, "fontWeight": "bold", "color": "#111827" }
+      },
+      { "id": "sp1", "type": "spacer", "props": { "height": 6 } },
+      {
+        "id": "subtitle",
+        "type": "text",
+        "props": { "text": "Server-Driven UI · 原生渲染 · 可扩展组件体系", "fontSize": 14, "color": "#6B7280" }
+      },
+      { "id": "sp2", "type": "spacer", "props": { "height": 24 } },
+      {
+        "id": "btn-start",
+        "type": "button",
+        "props": { "label": "开始使用" },
+        "events": { "tap": { "action": "navigate", "target": "bundle://DemoList" } }
+      },
+      { "id": "sp3", "type": "spacer", "props": { "height": 28 } },
+      {
+        "id": "sec-title",
+        "type": "text",
+        "props": { "text": "核心能力", "fontSize": 16, "fontWeight": "semibold", "color": "#374151" }
+      },
+      { "id": "sp4", "type": "spacer", "props": { "height": 10 } },
+      {
+        "id": "list",
+        "type": "list",
+        "props": {
+          "dataSource": {
+            "inline": [
+              { "title": "原生渲染", "subtitle": "基于 SwiftUI 直接绘制界面" },
+              { "title": "服务端配置", "subtitle": "布局与逻辑由 JSON 下发" },
+              { "title": "组件可扩展", "subtitle": "注册新组件即可扩展能力" }
+            ]
+          }
+        }
+      },
+      { "id": "sp5", "type": "spacer", "props": { "height": 20 } },
+      {
+        "id": "btn-repo",
+        "type": "button",
+        "props": { "label": "项目仓库", "style": "glass" },
+        "events": { "tap": { "action": "openURL", "target": "https://github.com/liangEN123/-sdui-mvp" } }
+      }
+    ]
+  }
+}
